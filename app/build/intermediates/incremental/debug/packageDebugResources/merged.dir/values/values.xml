@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F5F5</color>
+    <color name="black">#000000</color>
+    <color name="primary">#FF9800</color>
+    <color name="primary_dark">#F57C00</color>
+    <color name="primary_light">#FFB74D</color>
+    <color name="secondary">#9C27B0</color>
+    <color name="secondary_dark">#7B1FA2</color>
+    <color name="secondary_light">#BA68C8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_product_title">Cadastrar Sorvete</string>
+    <string name="app_name">Dupotti Sorvetes</string>
+    <string name="catalog_title">Catálogo de Sorvetes</string>
+    <string name="confirm_password_hint">Confirmar senha</string>
+    <string name="description_hint">Descrição</string>
+    <string name="email_hint">Email</string>
+    <string name="flavor_hint">Sabor</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_title">Faça login para continuar</string>
+    <string name="menu_add_product">Cadastrar Sorvete</string>
+    <string name="menu_logout">Sair</string>
+    <string name="name_hint">Nome completo</string>
+    <string name="navigation_drawer_close">Fechar menu</string>
+    <string name="navigation_drawer_open">Abrir menu</string>
+    <string name="password_hint">Senha</string>
+    <string name="phone_hint">Telefone</string>
+    <string name="price_hint">Preço (R$)</string>
+    <string name="product_name_hint">Nome do sorvete</string>
+    <string name="register_button">Cadastre-se</string>
+    <string name="register_title">Criar Conta</string>
+    <string name="save_button">Salvar Sorvete</string>
+    <string name="size_hint">Tamanho</string>
+    <style name="Theme.Sorveteria" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+    <style name="Theme.Sorveteria.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

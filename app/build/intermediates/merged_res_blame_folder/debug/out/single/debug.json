@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.dupottisorvetes.app-merged_res-71:/drawable_ic_whatsapp.xml.flat",
+        "source": "com.dupottisorvetes.app-main-73:/drawable/ic_whatsapp.xml"
+    },
+    {
+        "merged": "com.dupottisorvetes.app-merged_res-71:/drawable_spinner_background.xml.flat",
+        "source": "com.dupottisorvetes.app-main-73:/drawable/spinner_background.xml"
+    },
+    {
+        "merged": "com.dupottisorvetes.app-merged_res-71:/drawable_logo.png.flat",
+        "source": "com.dupottisorvetes.app-main-73:/drawable/logo.png"
+    },
+    {
+        "merged": "com.dupottisorvetes.app-merged_res-71:/drawable_ic_add.xml.flat",
+        "source": "com.dupottisorvetes.app-main-73:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.dupottisorvetes.app-merged_res-71:/drawable_nav_header_background.xml.flat",
+        "source": "com.dupottisorvetes.app-main-73:/drawable/nav_header_background.xml"
+    },
+    {
+        "merged": "com.dupottisorvetes.app-merged_res-71:/drawable_ic_logout.xml.flat",
+        "source": "com.dupottisorvetes.app-main-73:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.dupottisorvetes.app-merged_res-71:/drawable_ic_ice_cream.xml.flat",
+        "source": "com.dupottisorvetes.app-main-73:/drawable/ic_ice_cream.xml"
+    }
+]

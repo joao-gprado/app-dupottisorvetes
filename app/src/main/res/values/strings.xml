@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dupotti Sorvetes</string>
+    <string name="navigation_drawer_open">Abrir menu</string>
+    <string name="navigation_drawer_close">Fechar menu</string>
+    <string name="login_title">Faça login para continuar</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Senha</string>
+    <string name="login_button">Entrar</string>
+    <string name="register_button">Cadastre-se</string>
+    <string name="register_title">Criar Conta</string>
+    <string name="name_hint">Nome completo</string>
+    <string name="phone_hint">Telefone</string>
+    <string name="confirm_password_hint">Confirmar senha</string>
+    <string name="catalog_title">Catálogo de Sorvetes</string>
+    <string name="add_product_title">Cadastrar Sorvete</string>
+    <string name="product_name_hint">Nome do sorvete</string>
+    <string name="flavor_hint">Sabor</string>
+    <string name="size_hint">Tamanho</string>
+    <string name="price_hint">Preço (R$)</string>
+    <string name="description_hint">Descrição</string>
+    <string name="save_button">Salvar Sorvete</string>
+    <string name="menu_add_product">Cadastrar Sorvete</string>
+    <string name="menu_logout">Sair</string>
+</resources>
